@@ -1,12 +1,21 @@
 {
- "checkedAt": "2026-12-03T17:17:35.821Z",
+ "checkedAt": "2026-12-04T09:40:15.964Z",
  "patches": [
+  {
+   "kind": "patch",
+   "title": "Overwatch Retail Patch Notes – December 3, 2026",
+   "date": "2026-12-03",
+   "summary": "Covers: Hotfix Update · Map Voting · Live Patch Notes",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-12-03",
+   "image": "",
+   "source": "Blizzard · Patch notes"
+  },
   {
    "kind": "patch",
    "title": "Overwatch Retail Patch Notes – November 16, 2026",
    "date": "2026-11-16",
    "summary": "Covers: Hotfix Update · Competitive Play Updates",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-11-16",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/#patch-2026-11-16",
    "image": "",
    "source": "Blizzard · Patch notes"
   },
@@ -15,7 +24,7 @@
    "title": "Overwatch Retail Patch Notes – November 5, 2026",
    "date": "2026-11-05",
    "summary": "Covers: Hotfix Update · Hero Updates · Wrecking Ball · Bug Fixes",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-11-05",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/#patch-2026-11-05",
    "image": "",
    "source": "Blizzard · Patch notes"
   },
@@ -24,7 +33,7 @@
    "title": "Overwatch Retail Patch Notes – November 3, 2026",
    "date": "2026-11-03",
    "summary": "Covers: Taking Reign · OWCS World Finals Cheer Rally · Drive Signature Customization · Junkrat's Loot Hunt + Double XP Weekend · Excavation Initiative · General Updates",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-11-03",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/#patch-2026-11-03",
    "image": "",
    "source": "Blizzard · Patch notes"
   },
@@ -169,23 +178,23 @@
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
-   "items": 3,
-   "fetchedAt": 1796318256314
+   "items": 1,
+   "fetchedAt": 1796377216271
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1796318256342
+   "fetchedAt": 1796377216586
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1796318257809
+   "fetchedAt": 1796377216903
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1796318258130
+   "fetchedAt": 1796377217290
   }
  ],
  "errors": [],
