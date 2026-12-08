@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T13:17:20.501Z",
+ "checkedAt": "2026-12-08T04:22:11.751Z",
  "patches": [
   {
    "kind": "patch",
@@ -68,6 +68,15 @@
  "news": [
   {
    "kind": "news",
+   "title": "Crack the Case in Overwatch Season 6: Chasing Shadows",
+   "date": "2026-12-07",
+   "summary": "",
+   "url": "https://overwatch.blizzard.com/news/24316571/crack-the-case-in-overwatch-season-6-chasing-shadows",
+   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/nz/NZG6YQ7P5L501796067746451.png",
+   "source": "Overwatch.com news"
+  },
+  {
+   "kind": "news",
    "title": "Director’s Take: 5v5 and 6v6, Better Together",
    "date": "2026-11-10",
    "summary": "",
@@ -97,7 +106,7 @@
    "kind": "news",
    "title": "Feed Your Hunger in Reign of Talon – Season 5: A Grim Doctrine",
    "date": "2026-10-05",
-   "summary": "",
+   "summary": "Doctrine emerges from the frozen depths of Grímsvötn as Halloween madness rises from the grave, and the Reign of Talon races toward its thrilling conclusion.",
    "url": "https://overwatch.blizzard.com/news/24303008/feed-your-hunger-in-reign-of-talon-season-5-a-grim-doctrine",
    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/nd/NDGBEVGJS8F01790795168941.png",
    "source": "Overwatch.com news"
@@ -164,37 +173,28 @@
    "url": "https://overwatch.blizzard.com/news/24272113/celebrate-blizzcon-2026-with-a-hoard-of-in-game-items",
    "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/t7/T7H2VD9WNCJV1784242598664.png",
    "source": "Overwatch.com news"
-  },
-  {
-   "kind": "news",
-   "title": "Director's Take: Future Formats",
-   "date": "2026-07-15",
-   "summary": "Join Game Director Aaron Keller as he introduces upcoming Quick Play Hacked experiments that could change the fate of Overwatch…with your help!",
-   "url": "https://overwatch.blizzard.com/news/24289101/director-s-take-future-formats",
-   "image": "https://bnetcmsus-a.akamaihd.net/cms/blog_thumbnail/um/UME93D2XL9FB1783964897556.png",
-   "source": "Overwatch.com news"
   }
  ],
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
    "items": 1,
-   "fetchedAt": 1796649440841
+   "fetchedAt": 1796703732052
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1796649441206
+   "fetchedAt": 1796703733865
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1796649441811
+   "fetchedAt": 1796703734551
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1796649442223
+   "fetchedAt": 1796703735034
   }
  ],
  "errors": [],
