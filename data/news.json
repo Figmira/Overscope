@@ -1,6 +1,15 @@
 {
- "checkedAt": "2026-12-08T18:18:25.760Z",
+ "checkedAt": "2026-12-09T05:41:20.962Z",
  "patches": [
+  {
+   "kind": "patch",
+   "title": "Overwatch Retail Patch Notes – December 8, 2026",
+   "date": "2026-12-08",
+   "summary": "Covers: Season 6: Chasing Shadows · General Updates · Competitive Play Updates · Roster Updates · 5v5 Hero Updates · Tank",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-12-08",
+   "image": "",
+   "source": "Blizzard · Patch notes"
+  },
   {
    "kind": "patch",
    "title": "Overwatch Retail Patch Notes – December 3, 2026",
@@ -178,23 +187,23 @@
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
-   "items": 1,
-   "fetchedAt": 1796753905961
+   "items": 2,
+   "fetchedAt": 1796794881288
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1796753907147
+   "fetchedAt": 1796794881582
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1796753907435
+   "fetchedAt": 1796794881602
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1796753907814
+   "fetchedAt": 1796794881773
   }
  ],
  "errors": [],
