@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T20:47:06.548Z",
+ "generatedAt": "2026-12-11T05:51:02.750Z",
  "note": "Public hero and map descriptions from Blizzard via OverFast.",
  "heroes": {
   "ana": {
@@ -146,6 +146,37 @@
     }
    ]
   },
+  "cassidy": {
+   "name": "Cassidy",
+   "role": "damage",
+   "description": "Armed with his Peacekeeper revolver, the outlaw Cole Cassidy doles out justice on his own terms.",
+   "location": "Santa Fe, New Mexico, USA (formerly), Watchpoint: Gibraltar",
+   "age": 39,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Peacekeeper",
+     "description": "Accurate, powerful revolver.  Wildly fire remaining rounds."
+    },
+    {
+     "name": "Combat Roll",
+     "description": "Roll in the direction you're moving to take reduced damage and reload."
+    },
+    {
+     "name": "Flashbang",
+     "description": "Hinder enemies in front of you, slowing them and disabling movement abilities."
+    },
+    {
+     "name": "Deadeye",
+     "description": "Face off against your enemies. Press Q to lock on, then Q or ABILITY 3 to fire."
+    }
+   ]
+  },
   "anran": {
    "name": "Anran",
    "role": "damage",
@@ -220,72 +251,6 @@
     }
    ]
   },
-  "cassidy": {
-   "name": "Cassidy",
-   "role": "damage",
-   "description": "Armed with his Peacekeeper revolver, the outlaw Cole Cassidy doles out justice on his own terms.",
-   "location": "Santa Fe, New Mexico, USA (formerly), Watchpoint: Gibraltar",
-   "age": 39,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Peacekeeper",
-     "description": "Accurate, powerful revolver.  Wildly fire remaining rounds."
-    },
-    {
-     "name": "Combat Roll",
-     "description": "Roll in the direction you're moving to take reduced damage and reload."
-    },
-    {
-     "name": "Flashbang",
-     "description": "Hinder enemies in front of you, slowing them and disabling movement abilities."
-    },
-    {
-     "name": "Deadeye",
-     "description": "Face off against your enemies. Press Q to lock on, then Q or ABILITY 3 to fire."
-    }
-   ]
-  },
-  "doctrine": {
-   "name": "Doctrine",
-   "role": "support",
-   "description": "A cyberneticist turned supervillain, Doctrine uses his fleet of life-draining drones to decree destiny.",
-   "location": "Watchpoint: Grímsvötn",
-   "age": 77,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Eternal Scepter",
-     "description": "Mid-range weapon that heals allies and damages enemies.  Infused: Fires a larger piercing blast."
-    },
-    {
-     "name": "Infuse",
-     "description": "Add a powerful effect to your next ability."
-    },
-    {
-     "name": "Invigorating Drones",
-     "description": "Deploy drones to an ally, granting attack speed and healing.  Infused: Also deploy drones to yourself."
-    },
-    {
-     "name": "Shrouded Momentum",
-     "description": "Rush horizontally with damage reduction.  Infused: Gain free-flight."
-    },
-    {
-     "name": "Deliverance",
-     "description": "Launch a swarm of drones that reduces enemy maximum health and grants allies overhealth."
-    }
-   ]
-  },
   "dmon": {
    "name": "D.Mon",
    "role": "tank",
@@ -337,6 +302,41 @@
     }
    ]
   },
+  "doctrine": {
+   "name": "Doctrine",
+   "role": "support",
+   "description": "A cyberneticist turned supervillain, Doctrine uses his fleet of life-draining drones to decree destiny.",
+   "location": "Watchpoint: Grímsvötn",
+   "age": 77,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Eternal Scepter",
+     "description": "Mid-range weapon that heals allies and damages enemies.  Infused: Fires a larger piercing blast."
+    },
+    {
+     "name": "Infuse",
+     "description": "Add a powerful effect to your next ability."
+    },
+    {
+     "name": "Invigorating Drones",
+     "description": "Deploy drones to an ally, granting attack speed and healing.  Infused: Also deploy drones to yourself."
+    },
+    {
+     "name": "Shrouded Momentum",
+     "description": "Rush horizontally with damage reduction.  Infused: Gain free-flight."
+    },
+    {
+     "name": "Deliverance",
+     "description": "Launch a swarm of drones that reduces enemy maximum health and grants allies overhealth."
+    }
+   ]
+  },
   "domina": {
    "name": "Domina",
    "role": "tank",
@@ -375,7 +375,7 @@
   "doomfist": {
    "name": "Doomfist",
    "role": "tank",
-   "description": "Doomfist was the calculating leader of Talon, a terrorist organization and paramilitary force that works in direct opposition to Overwatch.",
+   "description": "Doomfist is the calculating leader of Talon, a terrorist organization and paramilitary force that works in direct opposition to Overwatch.",
    "location": "Oyo, Nigeria (formerly), Rome, Italy",
    "age": 47,
    "hitpoints": {
@@ -665,6 +665,45 @@
     {
      "name": "Vault",
      "description": "Scale short walls and grab ledges."
+    }
+   ]
+  },
+  "hudson": {
+   "name": "Hudson",
+   "role": "damage",
+   "description": "A private detective and local legend, Hudson will stop at nothing to uncover the truth.",
+   "location": "New York, New York",
+   "age": 46,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Stakeout",
+     "description": "Enemies that are capturing or contesting the objective are revealed to you."
+    },
+    {
+     "name": "Interrogator",
+     "description": "Handgun that fires four simultaneous shots."
+    },
+    {
+     "name": "Weatherproof",
+     "description": "Open your unbreakable umbrella to knock back enemies and block incoming damage."
+    },
+    {
+     "name": "Roughhouse",
+     "description": "Dash forward and strike enemies, slowing their movement."
+    },
+    {
+     "name": "High Line",
+     "description": "Launch a grappling hand that attaches to terrain, swinging you forward."
+    },
+    {
+     "name": "Lights Out",
+     "description": "Fire an explosive that plunges the enemy into darkness, limiting their visibility. Increases Hudson's attack and movement speed."
     }
    ]
   },
@@ -1306,41 +1345,6 @@
     }
    ]
   },
-  "roadhog": {
-   "name": "Roadhog",
-   "role": "tank",
-   "description": "Roadhog is a powerful enforcer with a well-earned reputation for random and wanton destruction.",
-   "location": "Junkertown, Australia (formerly)",
-   "age": 50,
-   "hitpoints": {
-    "total": 750,
-    "health": 750,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Scrap Gun",
-     "description": "Short-range shotgun that fires in two bursts."
-    },
-    {
-     "name": "Trash Compactor",
-     "description": "Absorb enemy projectiles, compacting them into an explosive ball of scrap."
-    },
-    {
-     "name": "Chain Hook",
-     "description": "Drag a targeted enemy towards you."
-    },
-    {
-     "name": "Take a Breather",
-     "description": "Heal yourself and reduce damage taken."
-    },
-    {
-     "name": "Whole Hog",
-     "description": "Damage and knock back enemies in front of you."
-    }
-   ]
-  },
   "shion": {
    "name": "Shion",
    "role": "damage",
@@ -1373,6 +1377,41 @@
     {
      "name": "Satsuriku Spree",
      "description": "Rush forward 3 times in a storm of gunfire."
+    }
+   ]
+  },
+  "roadhog": {
+   "name": "Roadhog",
+   "role": "tank",
+   "description": "Roadhog is a powerful enforcer with a well-earned reputation for random and wanton destruction.",
+   "location": "Junkertown, Australia (formerly)",
+   "age": 50,
+   "hitpoints": {
+    "total": 750,
+    "health": 750,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Scrap Gun",
+     "description": "Short-range shotgun that fires in two bursts."
+    },
+    {
+     "name": "Trash Compactor",
+     "description": "Absorb enemy projectiles, compacting them into an explosive ball of scrap."
+    },
+    {
+     "name": "Chain Hook",
+     "description": "Drag a targeted enemy towards you."
+    },
+    {
+     "name": "Take a Breather",
+     "description": "Heal yourself and reduce damage taken."
+    },
+    {
+     "name": "Whole Hog",
+     "description": "Damage and knock back enemies in front of you."
     }
    ]
   },
@@ -1411,6 +1450,37 @@
     }
    ]
   },
+  "sojourn": {
+   "name": "Sojourn",
+   "role": "damage",
+   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
+   "location": "Toronto, Canada",
+   "age": 51,
+   "hitpoints": {
+    "total": 225,
+    "health": 225,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Railgun",
+     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
+    },
+    {
+     "name": "Power Slide",
+     "description": "Ground slide that can cancel into a high jump."
+    },
+    {
+     "name": "Disruptor Shot",
+     "description": "Launch an energy burst that deals damage to enemies within it."
+    },
+    {
+     "name": "Overclock",
+     "description": "Railgun energy auto-charges for a short duration."
+    }
+   ]
+  },
   "sigma": {
    "name": "Sigma",
    "role": "tank",
@@ -1443,37 +1513,6 @@
     {
      "name": "Gravitic Flux",
      "description": "Manipulate gravity to lift enemies into the air and slam them back down."
-    }
-   ]
-  },
-  "sojourn": {
-   "name": "Sojourn",
-   "role": "damage",
-   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
-   "location": "Toronto, Canada",
-   "age": 51,
-   "hitpoints": {
-    "total": 225,
-    "health": 225,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Railgun",
-     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
-    },
-    {
-     "name": "Power Slide",
-     "description": "Ground slide that can cancel into a high jump."
-    },
-    {
-     "name": "Disruptor Shot",
-     "description": "Launch an energy burst that deals damage to enemies within it."
-    },
-    {
-     "name": "Overclock",
-     "description": "Railgun energy auto-charges for a short duration."
     }
    ]
   },
@@ -1512,6 +1551,37 @@
     }
    ]
   },
+  "symmetra": {
+   "name": "Symmetra",
+   "role": "damage",
+   "description": "Symmetra literally bends reality. By manipulating hard-light constructs, she crafts the world as she wishes it to be, in hopes of engineering a perfect society.",
+   "location": "Utopaea, India",
+   "age": 30,
+   "hitpoints": {
+    "total": 275,
+    "health": 125,
+    "armor": 0,
+    "shields": 150
+   },
+   "abilities": [
+    {
+     "name": "Photon Projector",
+     "description": "Short-range beam weapon with increasing damage.  Hold to charge, release to fire explosive orb."
+    },
+    {
+     "name": "Sentry Turret",
+     "description": "Deploy a small turret that damages and slows enemies."
+    },
+    {
+     "name": "Teleporter",
+     "description": "Create two temporary teleporters that enable instant travel between them."
+    },
+    {
+     "name": "Photon Barrier",
+     "description": "Deploy a massive energy barrier."
+    }
+   ]
+  },
   "sombra": {
    "name": "Sombra",
    "role": "support",
@@ -1544,37 +1614,6 @@
     {
      "name": "EMP",
      "description": "Deal damage to all nearby enemies equal to a percentage of their current health, hacking them and destroying barriers around you."
-    }
-   ]
-  },
-  "symmetra": {
-   "name": "Symmetra",
-   "role": "damage",
-   "description": "Symmetra literally bends reality. By manipulating hard-light constructs, she crafts the world as she wishes it to be, in hopes of engineering a perfect society.",
-   "location": "Utopaea, India",
-   "age": 30,
-   "hitpoints": {
-    "total": 275,
-    "health": 125,
-    "armor": 0,
-    "shields": 150
-   },
-   "abilities": [
-    {
-     "name": "Photon Projector",
-     "description": "Short-range beam weapon with increasing damage.  Hold to charge, release to fire explosive orb."
-    },
-    {
-     "name": "Sentry Turret",
-     "description": "Deploy a small turret that damages and slows enemies."
-    },
-    {
-     "name": "Teleporter",
-     "description": "Create two temporary teleporters that enable instant travel between them."
-    },
-    {
-     "name": "Photon Barrier",
-     "description": "Deploy a massive energy barrier."
     }
    ]
   },
@@ -1680,6 +1719,37 @@
     {
      "name": "Sundering Blade",
      "description": "Cleave through most defenses, dealing severe damage to enemies in front of you."
+    }
+   ]
+  },
+  "venture": {
+   "name": "Venture",
+   "role": "damage",
+   "description": "A globe-trotting archaeologist and explorer, Venture has a passion for solving history’s mysteries.",
+   "location": "Nova Scotia, Canada (Formerly), Roaming",
+   "age": 26,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "SMART Excavator",
+     "description": "Launch a seismic charge that bursts after a short distance."
+    },
+    {
+     "name": "Drill Dash",
+     "description": "Dash forward while above or underground, pushing enemies back. The cooldown is accelerated while Burrow is active."
+    },
+    {
+     "name": "Burrow",
+     "description": "Move underground and become invulnerable. Press or hold  LSHIFT  to emerge and damage enemies."
+    },
+    {
+     "name": "Tectonic Shock",
+     "description": "Send out damaging shockwaves."
     }
    ]
   },
@@ -1886,37 +1956,6 @@
     {
      "name": "Snap Kick",
      "description": "Quick melee damage increased by 50%, and its knockback is significantly increased."
-    }
-   ]
-  },
-  "venture": {
-   "name": "Venture",
-   "role": "damage",
-   "description": "A globe-trotting archaeologist and explorer, Venture has a passion for solving history’s mysteries.",
-   "location": "Nova Scotia, Canada (Formerly), Roaming",
-   "age": 26,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "SMART Excavator",
-     "description": "Launch a seismic charge that bursts after a short distance."
-    },
-    {
-     "name": "Drill Dash",
-     "description": "Dash forward while above or underground, pushing enemies back. The cooldown is accelerated while Burrow is active."
-    },
-    {
-     "name": "Burrow",
-     "description": "Move underground and become invulnerable. Press or hold  LSHIFT  to emerge and damage enemies."
-    },
-    {
-     "name": "Tectonic Shock",
-     "description": "Send out damaging shockwaves."
     }
    ]
   }
