@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T12:00:26.115Z",
+ "checkedAt": "2026-12-16T05:55:48.804Z",
  "patches": [
   {
    "kind": "patch",
@@ -197,22 +197,22 @@
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
    "items": 3,
-   "fetchedAt": 1797336026547
+   "fetchedAt": 1797400549192
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1797336026573
+   "fetchedAt": 1797400549614
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1797336026823
+   "fetchedAt": 1797400549916
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1797336027187
+   "fetchedAt": 1797400550354
   }
  ],
  "errors": [],
