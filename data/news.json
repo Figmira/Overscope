@@ -1,6 +1,15 @@
 {
- "checkedAt": "2026-12-17T12:58:24.867Z",
+ "checkedAt": "2026-12-17T19:44:34.103Z",
  "patches": [
+  {
+   "kind": "patch",
+   "title": "Technical Test Notes – December 17, 2026",
+   "date": "2026-12-17",
+   "summary": "Covers: About this Technical Test",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-12-17",
+   "image": "",
+   "source": "Blizzard · Patch notes"
+  },
   {
    "kind": "patch",
    "title": "Overwatch Retail Patch Notes – December 11, 2026",
@@ -196,23 +205,23 @@
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
-   "items": 3,
-   "fetchedAt": 1797512305390
+   "items": 4,
+   "fetchedAt": 1797536675291
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1797512305638
+   "fetchedAt": 1797536675562
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1797512305876
+   "fetchedAt": 1797536675847
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1797512306276
+   "fetchedAt": 1797536676242
   }
  ],
  "errors": [],
