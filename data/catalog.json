@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T05:51:02.750Z",
+ "generatedAt": "2026-12-17T12:58:29.492Z",
  "note": "Public hero and map descriptions from Blizzard via OverFast.",
  "heroes": {
   "ana": {
@@ -146,37 +146,6 @@
     }
    ]
   },
-  "cassidy": {
-   "name": "Cassidy",
-   "role": "damage",
-   "description": "Armed with his Peacekeeper revolver, the outlaw Cole Cassidy doles out justice on his own terms.",
-   "location": "Santa Fe, New Mexico, USA (formerly), Watchpoint: Gibraltar",
-   "age": 39,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Peacekeeper",
-     "description": "Accurate, powerful revolver.  Wildly fire remaining rounds."
-    },
-    {
-     "name": "Combat Roll",
-     "description": "Roll in the direction you're moving to take reduced damage and reload."
-    },
-    {
-     "name": "Flashbang",
-     "description": "Hinder enemies in front of you, slowing them and disabling movement abilities."
-    },
-    {
-     "name": "Deadeye",
-     "description": "Face off against your enemies. Press Q to lock on, then Q or ABILITY 3 to fire."
-    }
-   ]
-  },
   "anran": {
    "name": "Anran",
    "role": "damage",
@@ -248,6 +217,37 @@
     {
      "name": "B.O.B.",
      "description": "Deploy Bob. He charges forward and knocks enemies into the air, then attacks with his arm cannons."
+    }
+   ]
+  },
+  "cassidy": {
+   "name": "Cassidy",
+   "role": "damage",
+   "description": "Armed with his Peacekeeper revolver, the outlaw Cole Cassidy doles out justice on his own terms.",
+   "location": "Santa Fe, New Mexico, USA (formerly), Watchpoint: Gibraltar",
+   "age": 39,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Peacekeeper",
+     "description": "Accurate, powerful revolver.  Wildly fire remaining rounds."
+    },
+    {
+     "name": "Combat Roll",
+     "description": "Roll in the direction you're moving to take reduced damage and reload."
+    },
+    {
+     "name": "Flashbang",
+     "description": "Hinder enemies in front of you, slowing them and disabling movement abilities."
+    },
+    {
+     "name": "Deadeye",
+     "description": "Face off against your enemies. Press Q to lock on, then Q or ABILITY 3 to fire."
     }
    ]
   },
@@ -808,41 +808,6 @@
     }
    ]
   },
-  "junkrat": {
-   "name": "Junkrat",
-   "role": "damage",
-   "description": "Junkrat is an explosives-obsessed demolitionist who lives to cause chaos and destruction.",
-   "location": "Junkertown, Australia (formerly)",
-   "age": 27,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Frag Launcher",
-     "description": "Bouncing explosive projectile weapon."
-    },
-    {
-     "name": "Concussion Mine",
-     "description": "Throw a knockback mine with LSHIFT then detonate it with ABILITY 1."
-    },
-    {
-     "name": "Steel Trap",
-     "description": "Place an immobilizing trap."
-    },
-    {
-     "name": "RIP-Tire",
-     "description": "Drive and detonate an exploding tire."
-    },
-    {
-     "name": "Total Mayhem",
-     "description": "Deals no damage to self with explosives. Drop bombs on death."
-    }
-   ]
-  },
   "juno": {
    "name": "Juno",
    "role": "support",
@@ -879,6 +844,41 @@
     {
      "name": "Martian Overboots",
      "description": "While airborne, press SPACE to double jump and hold SPACE to hover."
+    }
+   ]
+  },
+  "junkrat": {
+   "name": "Junkrat",
+   "role": "damage",
+   "description": "Junkrat is an explosives-obsessed demolitionist who lives to cause chaos and destruction.",
+   "location": "Junkertown, Australia (formerly)",
+   "age": 27,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Frag Launcher",
+     "description": "Bouncing explosive projectile weapon."
+    },
+    {
+     "name": "Concussion Mine",
+     "description": "Throw a knockback mine with LSHIFT then detonate it with ABILITY 1."
+    },
+    {
+     "name": "Steel Trap",
+     "description": "Place an immobilizing trap."
+    },
+    {
+     "name": "RIP-Tire",
+     "description": "Drive and detonate an exploding tire."
+    },
+    {
+     "name": "Total Mayhem",
+     "description": "Deals no damage to self with explosives. Drop bombs on death."
     }
    ]
   },
@@ -1345,41 +1345,6 @@
     }
    ]
   },
-  "shion": {
-   "name": "Shion",
-   "role": "damage",
-   "description": "Once an omnic held captive by the Hashimoto Clan, now its most notorious Elder, Shion has transformed herself into a fearsome icon of hatred.",
-   "location": "Tokyo, Japan",
-   "age": 28,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Kira Pistols",
-     "description": "Rapid-fire anima pistols."
-    },
-    {
-     "name": "Execution",
-     "description": "Fire an X-shaped volley. Hold to tighten its spread."
-    },
-    {
-     "name": "Joyride",
-     "description": "Rev your engine. Reactivate to dismount and launch your bike forward."
-    },
-    {
-     "name": "Evade",
-     "description": "Dash and briefly gain overhealth."
-    },
-    {
-     "name": "Satsuriku Spree",
-     "description": "Rush forward 3 times in a storm of gunfire."
-    }
-   ]
-  },
   "roadhog": {
    "name": "Roadhog",
    "role": "tank",
@@ -1415,6 +1380,41 @@
     }
    ]
   },
+  "shion": {
+   "name": "Shion",
+   "role": "damage",
+   "description": "Once an omnic held captive by the Hashimoto Clan, now its most notorious Elder, Shion has transformed herself into a fearsome icon of hatred.",
+   "location": "Tokyo, Japan",
+   "age": 28,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Kira Pistols",
+     "description": "Rapid-fire anima pistols."
+    },
+    {
+     "name": "Execution",
+     "description": "Fire an X-shaped volley. Hold to tighten its spread."
+    },
+    {
+     "name": "Joyride",
+     "description": "Rev your engine. Reactivate to dismount and launch your bike forward."
+    },
+    {
+     "name": "Evade",
+     "description": "Dash and briefly gain overhealth."
+    },
+    {
+     "name": "Satsuriku Spree",
+     "description": "Rush forward 3 times in a storm of gunfire."
+    }
+   ]
+  },
   "sierra": {
    "name": "Sierra",
    "role": "damage",
@@ -1447,37 +1447,6 @@
     {
      "name": "Trailblazer",
      "description": "Deploy a drone that flies forward and drops explosives."
-    }
-   ]
-  },
-  "sojourn": {
-   "name": "Sojourn",
-   "role": "damage",
-   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
-   "location": "Toronto, Canada",
-   "age": 51,
-   "hitpoints": {
-    "total": 225,
-    "health": 225,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Railgun",
-     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
-    },
-    {
-     "name": "Power Slide",
-     "description": "Ground slide that can cancel into a high jump."
-    },
-    {
-     "name": "Disruptor Shot",
-     "description": "Launch an energy burst that deals damage to enemies within it."
-    },
-    {
-     "name": "Overclock",
-     "description": "Railgun energy auto-charges for a short duration."
     }
    ]
   },
@@ -1548,6 +1517,37 @@
     {
      "name": "Tactical Visor",
      "description": "Automatically aims your weapon at targets in view."
+    }
+   ]
+  },
+  "sojourn": {
+   "name": "Sojourn",
+   "role": "damage",
+   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
+   "location": "Toronto, Canada",
+   "age": 51,
+   "hitpoints": {
+    "total": 225,
+    "health": 225,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Railgun",
+     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
+    },
+    {
+     "name": "Power Slide",
+     "description": "Ground slide that can cancel into a high jump."
+    },
+    {
+     "name": "Disruptor Shot",
+     "description": "Launch an energy burst that deals damage to enemies within it."
+    },
+    {
+     "name": "Overclock",
+     "description": "Railgun energy auto-charges for a short duration."
     }
    ]
   },
