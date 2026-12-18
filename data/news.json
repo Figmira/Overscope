@@ -1,6 +1,15 @@
 {
- "checkedAt": "2026-12-18T17:42:50.668Z",
+ "checkedAt": "2026-12-18T21:56:41.877Z",
  "patches": [
+  {
+   "kind": "patch",
+   "title": "Overwatch Retail Patch Notes – December 18, 2026",
+   "date": "2026-12-18",
+   "summary": "Covers: 6v6 Hero Updates · Tank · D.Va · Domina · Doomfist · Junker Queen",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-12-18",
+   "image": "",
+   "source": "Blizzard · Patch notes"
+  },
   {
    "kind": "patch",
    "title": "Technical Test Notes – December 17, 2026",
@@ -205,23 +214,23 @@
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
-   "items": 4,
-   "fetchedAt": 1797615771122
+   "items": 5,
+   "fetchedAt": 1797631002144
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1797615771454
+   "fetchedAt": 1797631002377
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1797615771756
+   "fetchedAt": 1797631002622
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1797615772182
+   "fetchedAt": 1797631003031
   }
  ],
  "errors": [],
