@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:59:08.956Z",
+ "generatedAt": "2026-12-20T17:18:29.508Z",
  "note": "Official image URLs only. Images are served by Blizzard / OverFast, not stored here.",
  "heroes": {
   "anran": {
@@ -16,13 +16,6 @@
    "width": 256,
    "height": 256
   },
-  "ashe": {
-   "name": "Ashe",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4076bbaa2eb52a0bfe612434071e56e7702d5454473dbbea2f9e392a9d997a94.png",
-   "width": 256,
-   "height": 256
-  },
   "ana": {
    "name": "Ana",
    "role": "support",
@@ -30,10 +23,17 @@
    "width": 256,
    "height": 256
   },
-  "dmon": {
-   "name": "D.Mon",
-   "role": "tank",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a46c60b8562fdbd0b8308396d0808f7606fba208bc67cccf3f82fe56d2c73b9d.png",
+  "ashe": {
+   "name": "Ashe",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4076bbaa2eb52a0bfe612434071e56e7702d5454473dbbea2f9e392a9d997a94.png",
+   "width": 256,
+   "height": 256
+  },
+  "brigitte": {
+   "name": "Brigitte",
+   "role": "support",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/795fba91376d87d441a7f359ae12a3175dfa95825ccc4414cc6b95b129fc4cb0.png",
    "width": 256,
    "height": 256
   },
@@ -41,6 +41,13 @@
    "name": "Cassidy",
    "role": "damage",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/9240cd64cc8ef58df9acbf55204ab1b5d8578f743fda5931f0dbccbd75ab841b.png",
+   "width": 256,
+   "height": 256
+  },
+  "dmon": {
+   "name": "D.Mon",
+   "role": "tank",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a46c60b8562fdbd0b8308396d0808f7606fba208bc67cccf3f82fe56d2c73b9d.png",
    "width": 256,
    "height": 256
   },
@@ -58,17 +65,10 @@
    "width": 256,
    "height": 256
   },
-  "brigitte": {
-   "name": "Brigitte",
-   "role": "support",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/795fba91376d87d441a7f359ae12a3175dfa95825ccc4414cc6b95b129fc4cb0.png",
-   "width": 256,
-   "height": 256
-  },
-  "doomfist": {
-   "name": "Doomfist",
-   "role": "tank",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ff5c54f43ad253c7faeda9c4ed31d42582ea6b19205d197866f3dd0c0aa14c16.png",
+  "bastion": {
+   "name": "Bastion",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4ede795c2a681aaccfa72d0c901cba0cb8a2c292fd6a97b2ba9faed161c2d184.png",
    "width": 256,
    "height": 256
   },
@@ -107,17 +107,17 @@
    "width": 256,
    "height": 256
   },
-  "bastion": {
-   "name": "Bastion",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4ede795c2a681aaccfa72d0c901cba0cb8a2c292fd6a97b2ba9faed161c2d184.png",
-   "width": 256,
-   "height": 256
-  },
   "hanzo": {
    "name": "Hanzo",
    "role": "damage",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/78b61c3e806fb26b02b8980fba62189155074fc15bd865b0883268e546030be5.png",
+   "width": 256,
+   "height": 256
+  },
+  "doomfist": {
+   "name": "Doomfist",
+   "role": "tank",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ff5c54f43ad253c7faeda9c4ed31d42582ea6b19205d197866f3dd0c0aa14c16.png",
    "width": 256,
    "height": 256
   },
@@ -156,10 +156,10 @@
    "width": 256,
    "height": 256
   },
-  "juno": {
-   "name": "Juno",
+  "kiriko": {
+   "name": "Kiriko",
    "role": "support",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c0167d251e57b0aa2b1e16c37d87f0e7c77263db9dd0503d77b5f2589bf3e4a0.png",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/408603fe037e8576078eaac5eab2fb251489ced4003b11f5f522776d43d0b83d.png",
    "width": 256,
    "height": 256
   },
@@ -170,24 +170,10 @@
    "width": 256,
    "height": 256
   },
-  "kiriko": {
-   "name": "Kiriko",
+  "juno": {
+   "name": "Juno",
    "role": "support",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/408603fe037e8576078eaac5eab2fb251489ced4003b11f5f522776d43d0b83d.png",
-   "width": 256,
-   "height": 256
-  },
-  "mauga": {
-   "name": "Mauga",
-   "role": "tank",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/33d39bb439c08975197fc52eff4874716839711b5356c4fdc174f9c24bac1d0e.png",
-   "width": 256,
-   "height": 256
-  },
-  "lucio": {
-   "name": "Lúcio",
-   "role": "support",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/040bb13f5123ab93faad2f95627ba184608aef4b2469a4d3003859c7087df044.png",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/c0167d251e57b0aa2b1e16c37d87f0e7c77263db9dd0503d77b5f2589bf3e4a0.png",
    "width": 256,
    "height": 256
   },
@@ -198,10 +184,24 @@
    "width": 256,
    "height": 256
   },
+  "lucio": {
+   "name": "Lúcio",
+   "role": "support",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/040bb13f5123ab93faad2f95627ba184608aef4b2469a4d3003859c7087df044.png",
+   "width": 256,
+   "height": 256
+  },
   "mei": {
    "name": "Mei",
    "role": "damage",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4a55ced3bd597fb08e0fde9dc007f8543ac616ba98ca3db9b0e4d871a8ae17f8.png",
+   "width": 256,
+   "height": 256
+  },
+  "mauga": {
+   "name": "Mauga",
+   "role": "tank",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/33d39bb439c08975197fc52eff4874716839711b5356c4fdc174f9c24bac1d0e.png",
    "width": 256,
    "height": 256
   },
@@ -226,17 +226,17 @@
    "width": 256,
    "height": 256
   },
-  "pharah": {
-   "name": "Pharah",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/60ac2d5de4a6d34644d8872233da402f1436c87f804bb11a21661bb30bf4a51f.png",
-   "width": 256,
-   "height": 256
-  },
   "orisa": {
    "name": "Orisa",
    "role": "tank",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/a73958a28551f5254f3ab3f97c5f5f8d698a95c0b6a515d1a2b1caac169205a6.png",
+   "width": 256,
+   "height": 256
+  },
+  "pharah": {
+   "name": "Pharah",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/60ac2d5de4a6d34644d8872233da402f1436c87f804bb11a21661bb30bf4a51f.png",
    "width": 256,
    "height": 256
   },
@@ -254,13 +254,6 @@
    "width": 256,
    "height": 256
   },
-  "roadhog": {
-   "name": "Roadhog",
-   "role": "tank",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/89ddf07e4b619ed96169042e296a1b8856d102746f35add88284b44a9a5a6a03.png",
-   "width": 256,
-   "height": 256
-  },
   "reinhardt": {
    "name": "Reinhardt",
    "role": "tank",
@@ -268,10 +261,10 @@
    "width": 256,
    "height": 256
   },
-  "sierra": {
-   "name": "Sierra",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
+  "roadhog": {
+   "name": "Roadhog",
+   "role": "tank",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/89ddf07e4b619ed96169042e296a1b8856d102746f35add88284b44a9a5a6a03.png",
    "width": 256,
    "height": 256
   },
@@ -279,6 +272,13 @@
    "name": "Shion",
    "role": "damage",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/070481cf871590a2b45a51d1335f9fe3d65eb4e4d361ecdd998b34fae2ed65d5.png",
+   "width": 256,
+   "height": 256
+  },
+  "sierra": {
+   "name": "Sierra",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4bfd3d8b95844231115cb5bf4db03344c71bc3e865189c52403b2dc51438e63a.png",
    "width": 256,
    "height": 256
   },
@@ -317,13 +317,6 @@
    "width": 256,
    "height": 256
   },
-  "tracer": {
-   "name": "Tracer",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4504f6f15cb3feaa92ecd38e01dcf751cb5abdac2e0bb52d0555727e53277502.png",
-   "width": 256,
-   "height": 256
-  },
   "symmetra": {
    "name": "Symmetra",
    "role": "damage",
@@ -331,10 +324,24 @@
    "width": 256,
    "height": 256
   },
+  "tracer": {
+   "name": "Tracer",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4504f6f15cb3feaa92ecd38e01dcf751cb5abdac2e0bb52d0555727e53277502.png",
+   "width": 256,
+   "height": 256
+  },
   "vendetta": {
    "name": "Vendetta",
    "role": "damage",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/cf8ffb52b6f315546d5e94e9d6defad5a2c570798776956de23f47536f9529da.png",
+   "width": 256,
+   "height": 256
+  },
+  "widowmaker": {
+   "name": "Widowmaker",
+   "role": "damage",
+   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6e4702b45f196aaf51555cf57327322721f45458b17f5f0643ed008a88378259.png",
    "width": 256,
    "height": 256
   },
@@ -349,13 +356,6 @@
    "name": "Winston",
    "role": "tank",
    "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/46a10db3aa908c590ddc4e7606376a88143d1f1306ecfbea043263040f9529a5.png",
-   "width": 256,
-   "height": 256
-  },
-  "widowmaker": {
-   "name": "Widowmaker",
-   "role": "damage",
-   "url": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6e4702b45f196aaf51555cf57327322721f45458b17f5f0643ed008a88378259.png",
    "width": 256,
    "height": 256
   },
@@ -389,11 +389,6 @@
   }
  },
  "heroArt": {
-  "anran": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9b7863b08388e81f/69d6e0fa369d00815f7d8ccc/2600_Anran.png",
-   "width": 3840,
-   "height": 1122
-  },
   "ana": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt76ab9c7b4d291756/631a8bab636d390da7825df5/2600_Ana.jpg",
    "width": 2600,
@@ -404,13 +399,18 @@
    "width": 2600,
    "height": 760
   },
-  "brigitte": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt985b7156ca9b6e62/631a8b7f5f39a30d9cedbacc/2600_Brigitte.jpg",
-   "width": 2600,
-   "height": 760
+  "anran": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9b7863b08388e81f/69d6e0fa369d00815f7d8ccc/2600_Anran.png",
+   "width": 3840,
+   "height": 1122
   },
   "baptiste": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5ef4dacade9780da/631a8b99e337fa0dc7263be7/2600_Baptiste.jpg",
+   "width": 2600,
+   "height": 760
+  },
+  "brigitte": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt985b7156ca9b6e62/631a8b7f5f39a30d9cedbacc/2600_Brigitte.jpg",
    "width": 2600,
    "height": 760
   },
@@ -419,13 +419,18 @@
    "width": 2600,
    "height": 760
   },
+  "dmon": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2543b5c043d434ed/6a73d8971bb9c51a0d6bc682/2600_Dmon.png",
+   "width": 3840,
+   "height": 1122
+  },
   "cassidy": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt4bb4c31f6849c25b/631a8b781613910e6926bfd4/2600_Cassidy.jpg",
    "width": 2600,
    "height": 760
   },
-  "dmon": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2543b5c043d434ed/6a73d8971bb9c51a0d6bc682/2600_Dmon.png",
+  "domina": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5522a118520166f8/6981752246798a3f5135fce2/2600_Domina.png",
    "width": 3840,
    "height": 1122
   },
@@ -434,13 +439,13 @@
    "width": 3840,
    "height": 1122
   },
-  "domina": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5522a118520166f8/6981752246798a3f5135fce2/2600_Domina.png",
-   "width": 3840,
-   "height": 1122
-  },
   "doomfist": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blteaa58e824d1fc399/631a8b6b0e1b4f0e7b89a538/2600_Doomfist.jpg",
+   "width": 2600,
+   "height": 760
+  },
+  "echo": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6a6dc9da49d17b95/631a8b5feef3ae0e03c743ae/2600_Echo.jpg",
    "width": 2600,
    "height": 760
   },
@@ -449,10 +454,10 @@
    "width": 2600,
    "height": 760
   },
-  "echo": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6a6dc9da49d17b95/631a8b5feef3ae0e03c743ae/2600_Echo.jpg",
-   "width": 2600,
-   "height": 760
+  "emre": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb3519446b8ce60de/698cfe5dfa5dc9748c88fc81/2600_Emre.png",
+   "width": 3840,
+   "height": 1122
   },
   "freja": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltfd88f7e9b2d383ab/67ec5f176a1a262c61c31bf7/2600_Freja.jpg",
@@ -464,28 +469,18 @@
    "width": 2600,
    "height": 760
   },
-  "emre": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltb3519446b8ce60de/698cfe5dfa5dc9748c88fc81/2600_Emre.png",
-   "width": 3840,
-   "height": 1122
+  "hanzo": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6ea101bee04bc99e/631a8b505f39a30d9cedbac8/2600_Hanzo.jpg",
+   "width": 2600,
+   "height": 760
   },
   "hazard": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltd748c1f5f124ef06/671ac189ef1216fa37bf67e3/2600_Hazard.jpg",
    "width": 2600,
    "height": 760
   },
-  "hudson": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt308792e9da5c4c87/6b10b94a808b191b78bb275f/2600_Hudson.png",
-   "width": 3840,
-   "height": 1122
-  },
-  "hanzo": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6ea101bee04bc99e/631a8b505f39a30d9cedbac8/2600_Hanzo.jpg",
-   "width": 2600,
-   "height": 760
-  },
-  "junker-queen": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3a1be33596e910c4/631a8b49a0ff920e11e791bc/2600_Junker_Queen.jpg",
+  "illari": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9562c18014520536/64c03bd68365f5881905c8b4/2600_Illari.jpg",
    "width": 2600,
    "height": 760
   },
@@ -494,8 +489,13 @@
    "width": 3840,
    "height": 1122
   },
-  "illari": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9562c18014520536/64c03bd68365f5881905c8b4/2600_Illari.jpg",
+  "hudson": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt308792e9da5c4c87/6b10b94a808b191b78bb275f/2600_Hudson.png",
+   "width": 3840,
+   "height": 1122
+  },
+  "junker-queen": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt3a1be33596e910c4/631a8b49a0ff920e11e791bc/2600_Junker_Queen.jpg",
    "width": 2600,
    "height": 760
   },
@@ -504,8 +504,8 @@
    "width": 2600,
    "height": 760
   },
-  "kiriko": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt09d0b0474ed8053b/631a8b345f39a30d9cedbac4/2600_Kiriko.jpg",
+  "juno": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbc59ec946d1bfeaa/668dae9d839db28999d3657d/2600_Juno.jpg",
    "width": 2600,
    "height": 760
   },
@@ -514,13 +514,18 @@
    "width": 2600,
    "height": 760
   },
+  "kiriko": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt09d0b0474ed8053b/631a8b345f39a30d9cedbac4/2600_Kiriko.jpg",
+   "width": 2600,
+   "height": 760
+  },
   "lucio": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1193d24377ff3b38/631a8b2b1613910e6926bfd0/2600_Lucio.jpg",
    "width": 2600,
    "height": 760
   },
-  "juno": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbc59ec946d1bfeaa/668dae9d839db28999d3657d/2600_Juno.jpg",
+  "mauga": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5449cd196343e5cc/654d7d436864f761cb9116fc/2600_Mauga.jpg",
    "width": 2600,
    "height": 760
   },
@@ -539,18 +544,13 @@
    "width": 3840,
    "height": 1122
   },
-  "orisa": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2a3558a604095f57/631a8b0b0e1b4f0e7b89a52c/2600_Orisa.jpg",
-   "width": 2600,
-   "height": 760
-  },
-  "mauga": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt5449cd196343e5cc/654d7d436864f761cb9116fc/2600_Mauga.jpg",
-   "width": 2600,
-   "height": 760
-  },
   "moira": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt0556ab9582933672/631a8b176d5f7a0df8d92794/2600_Moira.jpg",
+   "width": 2600,
+   "height": 760
+  },
+  "orisa": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt2a3558a604095f57/631a8b0b0e1b4f0e7b89a52c/2600_Orisa.jpg",
    "width": 2600,
    "height": 760
   },
@@ -564,8 +564,8 @@
    "width": 2600,
    "height": 760
   },
-  "reaper": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt205f5d2e64729af4/631a8af90e1b4f0e7b89a528/2600_Reaper.jpg",
+  "roadhog": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt53bec63947a5bd1f/631a8ae585af980dae7a2eee/2600_Roadhog.jpg",
    "width": 2600,
    "height": 760
   },
@@ -574,8 +574,8 @@
    "width": 2600,
    "height": 760
   },
-  "roadhog": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt53bec63947a5bd1f/631a8ae585af980dae7a2eee/2600_Roadhog.jpg",
+  "reaper": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt205f5d2e64729af4/631a8af90e1b4f0e7b89a528/2600_Reaper.jpg",
    "width": 2600,
    "height": 760
   },
@@ -584,23 +584,23 @@
    "width": 3840,
    "height": 1122
   },
-  "sojourn": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt074d60a0c1b22e57/631a8ad3a633280e74dc25b9/2600_Sojourn.jpg",
-   "width": 2600,
-   "height": 760
-  },
   "sierra": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltbfeb25b49ede0408/69d6dab0ffc7dd7d06813993/2600_Sierra.png",
    "width": 3840,
    "height": 1122
   },
-  "soldier-76": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1fdfbf1c51e0c05d/631a8ac9a0ff920e11e791b4/2600_Soldier_76.jpg",
+  "sigma": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd6803238893c4ee/631a8adb6d5f7a0df8d92790/2600_Sigma.jpg",
    "width": 2600,
    "height": 760
   },
-  "sigma": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltcd6803238893c4ee/631a8adb6d5f7a0df8d92790/2600_Sigma.jpg",
+  "sojourn": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt074d60a0c1b22e57/631a8ad3a633280e74dc25b9/2600_Sojourn.jpg",
+   "width": 2600,
+   "height": 760
+  },
+  "soldier-76": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt1fdfbf1c51e0c05d/631a8ac9a0ff920e11e791b4/2600_Soldier_76.jpg",
    "width": 2600,
    "height": 760
   },
@@ -614,23 +614,13 @@
    "width": 2600,
    "height": 760
   },
-  "tracer": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9a87fc6f2249d9c8/631a8aaba633280e74dc25b5/2600_Tracer.jpg",
-   "width": 2600,
-   "height": 760
-  },
   "torbjorn": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt6704d0e1812cb068/631a8ab1a0ff920e11e791ac/2600_Torbjorn.jpg",
    "width": 2600,
    "height": 760
   },
-  "venture": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte622280f74e18bd7/65e7a10b31e2488e2e63ae8e/2600_Venture.jpg",
-   "width": 2600,
-   "height": 760
-  },
-  "widowmaker": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt86d1bcba4c0d4730/631a8a98eef3ae0e03c74392/2600_Widowmaker.jpg",
+  "tracer": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt9a87fc6f2249d9c8/631a8aaba633280e74dc25b5/2600_Tracer.jpg",
    "width": 2600,
    "height": 760
   },
@@ -638,6 +628,16 @@
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt22bd880e78e94c03/692f5b1c6da5309b6107b257/2600_Vendetta.png",
    "width": 3840,
    "height": 1122
+  },
+  "widowmaker": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt86d1bcba4c0d4730/631a8a98eef3ae0e03c74392/2600_Widowmaker.jpg",
+   "width": 2600,
+   "height": 760
+  },
+  "venture": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte622280f74e18bd7/65e7a10b31e2488e2e63ae8e/2600_Venture.jpg",
+   "width": 2600,
+   "height": 760
   },
   "winston": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltf6c81bc8f3db2ce9/631a8aa4636d390da7825dcb/2600_Winston.jpg",
@@ -743,17 +743,6 @@
     0.371
    ]
   },
-  "reaper": {
-   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte30e9043aa5cacb2/Damage_-_Reaper.png",
-   "width": 1037,
-   "height": 1686,
-   "bbox": [
-    0.065,
-    0.002,
-    0.923,
-    0.888
-   ]
-  },
   "reinhardt": {
    "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/bltdf9dece108257e84/660c5ed039a9b3cb99f86c70/Reinhardt.png",
    "width": 3840,
@@ -763,6 +752,17 @@
     0.029,
     0.763,
     1
+   ]
+  },
+  "reaper": {
+   "url": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blte30e9043aa5cacb2/Damage_-_Reaper.png",
+   "width": 1037,
+   "height": 1686,
+   "bbox": [
+    0.065,
+    0.002,
+    0.923,
+    0.888
    ]
   },
   "sojourn": {
@@ -823,39 +823,27 @@
    "width": 1200,
    "height": 675
   },
-  "arena-victoriae": {
-   "name": "Arena Victoriae",
-   "url": "https://overfast-api.tekrop.fr/static/maps/arena-victoriae.jpg",
-   "width": 1000,
-   "height": 563
-  },
   "anubis": {
    "name": "Temple of Anubis",
    "url": "https://overfast-api.tekrop.fr/static/maps/anubis.jpg",
    "width": 1200,
    "height": 750
   },
-  "black-forest": {
-   "name": "Black Forest",
-   "url": "https://overfast-api.tekrop.fr/static/maps/black-forest.jpg",
-   "width": 1200,
-   "height": 675
-  },
-  "blizzard-world": {
-   "name": "Blizzard World",
-   "url": "https://overfast-api.tekrop.fr/static/maps/blizzard-world.jpg",
-   "width": 1200,
-   "height": 675
-  },
-  "ayutthaya": {
-   "name": "Ayutthaya",
-   "url": "https://overfast-api.tekrop.fr/static/maps/ayutthaya.jpg",
-   "width": 1200,
-   "height": 674
+  "arena-victoriae": {
+   "name": "Arena Victoriae",
+   "url": "https://overfast-api.tekrop.fr/static/maps/arena-victoriae.jpg",
+   "width": 1000,
+   "height": 563
   },
   "busan": {
    "name": "Busan",
    "url": "https://overfast-api.tekrop.fr/static/maps/busan.jpg",
+   "width": 1200,
+   "height": 675
+  },
+  "black-forest": {
+   "name": "Black Forest",
+   "url": "https://overfast-api.tekrop.fr/static/maps/black-forest.jpg",
    "width": 1200,
    "height": 675
   },
@@ -865,23 +853,23 @@
    "width": 1000,
    "height": 625
   },
-  "circuit-royal": {
-   "name": "Circuit Royal",
-   "url": "https://overfast-api.tekrop.fr/static/maps/circuit-royal.jpg",
-   "width": 1200,
-   "height": 675
-  },
   "castillo": {
    "name": "Castillo",
    "url": "https://overfast-api.tekrop.fr/static/maps/castillo.jpg",
    "width": 1200,
    "height": 675
   },
-  "colosseo": {
-   "name": "Colosseo",
-   "url": "https://overfast-api.tekrop.fr/static/maps/colosseo.jpg",
+  "circuit-royal": {
+   "name": "Circuit Royal",
+   "url": "https://overfast-api.tekrop.fr/static/maps/circuit-royal.jpg",
    "width": 1200,
    "height": 675
+  },
+  "ayutthaya": {
+   "name": "Ayutthaya",
+   "url": "https://overfast-api.tekrop.fr/static/maps/ayutthaya.jpg",
+   "width": 1200,
+   "height": 674
   },
   "dorado": {
    "name": "Dorado",
@@ -895,17 +883,11 @@
    "width": 1200,
    "height": 675
   },
-  "eichenwalde": {
-   "name": "Eichenwalde",
-   "url": "https://overfast-api.tekrop.fr/static/maps/eichenwalde.jpg",
+  "colosseo": {
+   "name": "Colosseo",
+   "url": "https://overfast-api.tekrop.fr/static/maps/colosseo.jpg",
    "width": 1200,
-   "height": 726
-  },
-  "gogadoro": {
-   "name": "Gogadoro",
-   "url": "https://overfast-api.tekrop.fr/static/maps/gogadoro.jpg",
-   "width": 1000,
-   "height": 563
+   "height": 675
   },
   "esperanca": {
    "name": "Esperança",
@@ -913,11 +895,35 @@
    "width": 1200,
    "height": 675
   },
+  "gogadoro": {
+   "name": "Gogadoro",
+   "url": "https://overfast-api.tekrop.fr/static/maps/gogadoro.jpg",
+   "width": 1000,
+   "height": 563
+  },
   "grimsvotn": {
    "name": "Grímsvötn",
    "url": "https://overfast-api.tekrop.fr/static/maps/grimsvotn.jpg",
    "width": 1200,
    "height": 675
+  },
+  "blizzard-world": {
+   "name": "Blizzard World",
+   "url": "https://overfast-api.tekrop.fr/static/maps/blizzard-world.jpg",
+   "width": 1200,
+   "height": 675
+  },
+  "hanamura": {
+   "name": "Hanamura",
+   "url": "https://overfast-api.tekrop.fr/static/maps/hanamura.jpg",
+   "width": 1200,
+   "height": 750
+  },
+  "eichenwalde": {
+   "name": "Eichenwalde",
+   "url": "https://overfast-api.tekrop.fr/static/maps/eichenwalde.jpg",
+   "width": 1200,
+   "height": 726
   },
   "hanaoka": {
    "name": "Hanaoka",
@@ -931,15 +937,9 @@
    "width": 1200,
    "height": 750
   },
-  "hollywood": {
-   "name": "Hollywood",
-   "url": "https://overfast-api.tekrop.fr/static/maps/hollywood.jpg",
-   "width": 1200,
-   "height": 750
-  },
-  "hanamura": {
-   "name": "Hanamura",
-   "url": "https://overfast-api.tekrop.fr/static/maps/hanamura.jpg",
+  "horizon": {
+   "name": "Horizon Lunar Colony",
+   "url": "https://overfast-api.tekrop.fr/static/maps/horizon.jpg",
    "width": 1200,
    "height": 750
   },
@@ -949,21 +949,15 @@
    "width": 1200,
    "height": 750
   },
-  "horizon": {
-   "name": "Horizon Lunar Colony",
-   "url": "https://overfast-api.tekrop.fr/static/maps/horizon.jpg",
-   "width": 1200,
-   "height": 750
-  },
   "junkertown": {
    "name": "Junkertown",
    "url": "https://overfast-api.tekrop.fr/static/maps/junkertown.jpg",
    "width": 1200,
    "height": 675
   },
-  "kings-row": {
-   "name": "King’s Row",
-   "url": "https://overfast-api.tekrop.fr/static/maps/kings-row.jpg",
+  "hollywood": {
+   "name": "Hollywood",
+   "url": "https://overfast-api.tekrop.fr/static/maps/hollywood.jpg",
    "width": 1200,
    "height": 750
   },
@@ -978,6 +972,12 @@
    "url": "https://overfast-api.tekrop.fr/static/maps/kanezaka.jpg",
    "width": 1200,
    "height": 675
+  },
+  "kings-row": {
+   "name": "King’s Row",
+   "url": "https://overfast-api.tekrop.fr/static/maps/kings-row.jpg",
+   "width": 1200,
+   "height": 750
   },
   "malevento": {
    "name": "Malevento",
@@ -1009,11 +1009,11 @@
    "width": 1200,
    "height": 675
   },
-  "new-junk-city": {
-   "name": "New Junk City",
-   "url": "https://overfast-api.tekrop.fr/static/maps/new-junk-city.jpg",
-   "width": 1200,
-   "height": 750
+  "neon-junction": {
+   "name": "Neon Junction",
+   "url": "https://overfast-api.tekrop.fr/static/maps/neon-junction.jpg",
+   "width": 2193,
+   "height": 1187
   },
   "numbani": {
    "name": "Numbani",
@@ -1021,21 +1021,21 @@
    "width": 1200,
    "height": 726
   },
-  "neon-junction": {
-   "name": "Neon Junction",
-   "url": "https://overfast-api.tekrop.fr/static/maps/neon-junction.jpg",
-   "width": 2193,
-   "height": 1187
-  },
-  "paraiso": {
-   "name": "Paraíso",
-   "url": "https://overfast-api.tekrop.fr/static/maps/paraiso.jpg",
+  "new-junk-city": {
+   "name": "New Junk City",
+   "url": "https://overfast-api.tekrop.fr/static/maps/new-junk-city.jpg",
    "width": 1200,
-   "height": 675
+   "height": 750
   },
   "oasis": {
    "name": "Oasis",
    "url": "https://overfast-api.tekrop.fr/static/maps/oasis.jpg",
+   "width": 1200,
+   "height": 675
+  },
+  "paraiso": {
+   "name": "Paraíso",
+   "url": "https://overfast-api.tekrop.fr/static/maps/paraiso.jpg",
    "width": 1200,
    "height": 675
   },
@@ -1051,12 +1051,6 @@
    "width": 1200,
    "height": 675
   },
-  "powder-keg-mine": {
-   "name": "Powder Keg Mine",
-   "url": "https://overfast-api.tekrop.fr/static/maps/powder-keg-mine.jpg",
-   "width": 1000,
-   "height": 569
-  },
   "place-lacroix": {
    "name": "Place Lacroix",
    "url": "https://overfast-api.tekrop.fr/static/maps/place-lacroix.jpg",
@@ -1069,17 +1063,17 @@
    "width": 1000,
    "height": 625
   },
+  "powder-keg-mine": {
+   "name": "Powder Keg Mine",
+   "url": "https://overfast-api.tekrop.fr/static/maps/powder-keg-mine.jpg",
+   "width": 1000,
+   "height": 569
+  },
   "redwood-dam": {
    "name": "Redwood Dam",
    "url": "https://overfast-api.tekrop.fr/static/maps/redwood-dam.jpg",
    "width": 1000,
    "height": 563
-  },
-  "route-66": {
-   "name": "Route 66",
-   "url": "https://overfast-api.tekrop.fr/static/maps/route-66.jpg",
-   "width": 1000,
-   "height": 625
   },
   "rialto": {
    "name": "Rialto",
@@ -1087,21 +1081,15 @@
    "width": 1200,
    "height": 675
   },
-  "runasapi": {
-   "name": "Runasapi",
-   "url": "https://overfast-api.tekrop.fr/static/maps/runasapi.jpg",
-   "width": 1200,
-   "height": 675
+  "route-66": {
+   "name": "Route 66",
+   "url": "https://overfast-api.tekrop.fr/static/maps/route-66.jpg",
+   "width": 1000,
+   "height": 625
   },
   "samoa": {
    "name": "Samoa",
    "url": "https://overfast-api.tekrop.fr/static/maps/samoa.jpg",
-   "width": 1200,
-   "height": 750
-  },
-  "suravasa": {
-   "name": "Suravasa",
-   "url": "https://overfast-api.tekrop.fr/static/maps/suravasa.jpg",
    "width": 1200,
    "height": 750
   },
@@ -1110,6 +1098,12 @@
    "url": "https://overfast-api.tekrop.fr/static/maps/shambali-monastery.jpg",
    "width": 1200,
    "height": 541
+  },
+  "suravasa": {
+   "name": "Suravasa",
+   "url": "https://overfast-api.tekrop.fr/static/maps/suravasa.jpg",
+   "width": 1200,
+   "height": 750
   },
   "thames-district": {
    "name": "Thames District",
@@ -1123,17 +1117,23 @@
    "width": 1200,
    "height": 669
   },
+  "volskaya": {
+   "name": "Volskaya Industries",
+   "url": "https://overfast-api.tekrop.fr/static/maps/volskaya.jpg",
+   "width": 1200,
+   "height": 646
+  },
   "watchpoint-gibraltar": {
    "name": "Watchpoint: Gibraltar",
    "url": "https://overfast-api.tekrop.fr/static/maps/watchpoint-gibraltar.jpg",
    "width": 1200,
    "height": 721
   },
-  "volskaya": {
-   "name": "Volskaya Industries",
-   "url": "https://overfast-api.tekrop.fr/static/maps/volskaya.jpg",
+  "runasapi": {
+   "name": "Runasapi",
+   "url": "https://overfast-api.tekrop.fr/static/maps/runasapi.jpg",
    "width": 1200,
-   "height": 646
+   "height": 675
   },
   "workshop-chamber": {
    "name": "Workshop Chamber",
@@ -1147,15 +1147,15 @@
    "width": 1000,
    "height": 563
   },
-  "workshop-island": {
-   "name": "Workshop Island",
-   "url": "https://overfast-api.tekrop.fr/static/maps/workshop-island.jpg",
-   "width": 1000,
-   "height": 563
-  },
   "workshop-green-screen": {
    "name": "Workshop Green Screen",
    "url": "https://overfast-api.tekrop.fr/static/maps/workshop-green-screen.jpg",
+   "width": 1000,
+   "height": 563
+  },
+  "workshop-island": {
+   "name": "Workshop Island",
+   "url": "https://overfast-api.tekrop.fr/static/maps/workshop-island.jpg",
    "width": 1000,
    "height": 563
   },
