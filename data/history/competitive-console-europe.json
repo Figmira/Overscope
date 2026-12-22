@@ -12254,6 +12254,341 @@
      "banrate": 2
     }
    ]
+  },
+  {
+   "day": "2026-12-22",
+   "rows": [
+    {
+     "hero": "ana",
+     "pickrate": 21.3,
+     "winrate": 46.7,
+     "banrate": 8
+    },
+    {
+     "hero": "anran",
+     "pickrate": 5.2,
+     "winrate": 48.8,
+     "banrate": 8.9
+    },
+    {
+     "hero": "ashe",
+     "pickrate": 12.8,
+     "winrate": 51,
+     "banrate": 2.6
+    },
+    {
+     "hero": "baptiste",
+     "pickrate": 8.9,
+     "winrate": 51.6,
+     "banrate": 0.8
+    },
+    {
+     "hero": "bastion",
+     "pickrate": 11.6,
+     "winrate": 45.4,
+     "banrate": 9
+    },
+    {
+     "hero": "brigitte",
+     "pickrate": 6.8,
+     "winrate": 54.3,
+     "banrate": 1
+    },
+    {
+     "hero": "cassidy",
+     "pickrate": 13.3,
+     "winrate": 48.1,
+     "banrate": 5.5
+    },
+    {
+     "hero": "dmon",
+     "pickrate": 1.9,
+     "winrate": 47.9,
+     "banrate": 0.9
+    },
+    {
+     "hero": "doctrine",
+     "pickrate": 9.1,
+     "winrate": 47.8,
+     "banrate": 0.3
+    },
+    {
+     "hero": "domina",
+     "pickrate": 5.3,
+     "winrate": 52.4,
+     "banrate": 5.9
+    },
+    {
+     "hero": "doomfist",
+     "pickrate": 8.6,
+     "winrate": 51.7,
+     "banrate": 17.2
+    },
+    {
+     "hero": "dva",
+     "pickrate": 9,
+     "winrate": 50,
+     "banrate": 26.6
+    },
+    {
+     "hero": "echo",
+     "pickrate": 4,
+     "winrate": 49.3,
+     "banrate": 0.5
+    },
+    {
+     "hero": "emre",
+     "pickrate": 4.5,
+     "winrate": 46.3,
+     "banrate": 0.1
+    },
+    {
+     "hero": "freja",
+     "pickrate": 4.9,
+     "winrate": 47.9,
+     "banrate": 1.7
+    },
+    {
+     "hero": "genji",
+     "pickrate": 10.1,
+     "winrate": 52.2,
+     "banrate": 8.9
+    },
+    {
+     "hero": "hanzo",
+     "pickrate": 8.4,
+     "winrate": 49.1,
+     "banrate": 1.2
+    },
+    {
+     "hero": "hazard",
+     "pickrate": 2.8,
+     "winrate": 46.3,
+     "banrate": 1.1
+    },
+    {
+     "hero": "hudson",
+     "pickrate": 20.2,
+     "winrate": 49.3,
+     "banrate": 4.4
+    },
+    {
+     "hero": "illari",
+     "pickrate": 7.8,
+     "winrate": 52,
+     "banrate": 0.2
+    },
+    {
+     "hero": "jetpack-cat",
+     "pickrate": 7.2,
+     "winrate": 47.3,
+     "banrate": 6.6
+    },
+    {
+     "hero": "junker-queen",
+     "pickrate": 5.1,
+     "winrate": 53,
+     "banrate": 0.8
+    },
+    {
+     "hero": "junkrat",
+     "pickrate": 8.5,
+     "winrate": 50.3,
+     "banrate": 4.2
+    },
+    {
+     "hero": "juno",
+     "pickrate": 21.7,
+     "winrate": 50.3,
+     "banrate": 0.4
+    },
+    {
+     "hero": "kiriko",
+     "pickrate": 18,
+     "winrate": 46.2,
+     "banrate": 1.1
+    },
+    {
+     "hero": "lifeweaver",
+     "pickrate": 13.8,
+     "winrate": 47.9,
+     "banrate": 0.5
+    },
+    {
+     "hero": "lucio",
+     "pickrate": 5.8,
+     "winrate": 52.2,
+     "banrate": 0.6
+    },
+    {
+     "hero": "mauga",
+     "pickrate": 5.1,
+     "winrate": 48.3,
+     "banrate": 30.6
+    },
+    {
+     "hero": "mei",
+     "pickrate": 7.8,
+     "winrate": 49.7,
+     "banrate": 7.8
+    },
+    {
+     "hero": "mercy",
+     "pickrate": 18.8,
+     "winrate": 49.4,
+     "banrate": 16.5
+    },
+    {
+     "hero": "mizuki",
+     "pickrate": 8.6,
+     "winrate": 50.5,
+     "banrate": 1.7
+    },
+    {
+     "hero": "moira",
+     "pickrate": 26.8,
+     "winrate": 49.5,
+     "banrate": 10.1
+    },
+    {
+     "hero": "orisa",
+     "pickrate": 13.9,
+     "winrate": 49.3,
+     "banrate": 41.8
+    },
+    {
+     "hero": "pharah",
+     "pickrate": 2.6,
+     "winrate": 50,
+     "banrate": 2.3
+    },
+    {
+     "hero": "ramattra",
+     "pickrate": 7.4,
+     "winrate": 46.9,
+     "banrate": 4.9
+    },
+    {
+     "hero": "reaper",
+     "pickrate": 11.6,
+     "winrate": 51.1,
+     "banrate": 7.4
+    },
+    {
+     "hero": "reinhardt",
+     "pickrate": 10.7,
+     "winrate": 52.7,
+     "banrate": 3.2
+    },
+    {
+     "hero": "roadhog",
+     "pickrate": 10.8,
+     "winrate": 48.7,
+     "banrate": 12.8
+    },
+    {
+     "hero": "shion",
+     "pickrate": 7.9,
+     "winrate": 52.4,
+     "banrate": 0.7
+    },
+    {
+     "hero": "sierra",
+     "pickrate": 11.9,
+     "winrate": 49.4,
+     "banrate": 25.7
+    },
+    {
+     "hero": "sigma",
+     "pickrate": 8.3,
+     "winrate": 48.1,
+     "banrate": 3
+    },
+    {
+     "hero": "sojourn",
+     "pickrate": 9.2,
+     "winrate": 44.8,
+     "banrate": 0.6
+    },
+    {
+     "hero": "soldier-76",
+     "pickrate": 19.6,
+     "winrate": 49.3,
+     "banrate": 2.3
+    },
+    {
+     "hero": "sombra",
+     "pickrate": 7.6,
+     "winrate": 50.7,
+     "banrate": 6.4
+    },
+    {
+     "hero": "symmetra",
+     "pickrate": 2.5,
+     "winrate": 50.4,
+     "banrate": 5.9
+    },
+    {
+     "hero": "torbjorn",
+     "pickrate": 6.6,
+     "winrate": 52.7,
+     "banrate": 5.2
+    },
+    {
+     "hero": "tracer",
+     "pickrate": 7,
+     "winrate": 52.8,
+     "banrate": 24.1
+    },
+    {
+     "hero": "vendetta",
+     "pickrate": 2.1,
+     "winrate": 48.8,
+     "banrate": 1
+    },
+    {
+     "hero": "venture",
+     "pickrate": 1.4,
+     "winrate": 52.8,
+     "banrate": 0.2
+    },
+    {
+     "hero": "widowmaker",
+     "pickrate": 6.2,
+     "winrate": 51.6,
+     "banrate": 42
+    },
+    {
+     "hero": "winston",
+     "pickrate": 4.2,
+     "winrate": 49.6,
+     "banrate": 2.4
+    },
+    {
+     "hero": "wrecking-ball",
+     "pickrate": 2.5,
+     "winrate": 46.2,
+     "banrate": 2.2
+    },
+    {
+     "hero": "wuyang",
+     "pickrate": 3.1,
+     "winrate": 48.6,
+     "banrate": 0.1
+    },
+    {
+     "hero": "zarya",
+     "pickrate": 4.4,
+     "winrate": 46.6,
+     "banrate": 31.2
+    },
+    {
+     "hero": "zenyatta",
+     "pickrate": 14.6,
+     "winrate": 53.3,
+     "banrate": 2
+    }
+   ]
   }
  ]
 }
