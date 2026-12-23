@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:58:29.492Z",
+ "generatedAt": "2026-12-23T13:43:56.574Z",
  "note": "Public hero and map descriptions from Blizzard via OverFast.",
  "heroes": {
   "ana": {
@@ -146,49 +146,6 @@
     }
    ]
   },
-  "anran": {
-   "name": "Anran",
-   "role": "damage",
-   "description": "The star graduate of Wuxing University’s Fire College, Anran is always burning to push her limits.",
-   "location": "Wuxing University, Chengdu (Previous), Watchpoint Gibraltar (Current)",
-   "age": 22,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Zhuque Fans",
-     "description": "Hand fans that shoot fiery projectiles."
-    },
-    {
-     "name": "Fan the Flames",
-     "description": "Hot wind blast that amplifies burning damage."
-    },
-    {
-     "name": "Dancing Blaze",
-     "description": "Dodge all damage while striking nearby enemies, healing yourself for each enemy hit."
-    },
-    {
-     "name": "Inferno Rush",
-     "description": "Propel yourself forward and damage enemies you impact."
-    },
-    {
-     "name": "Vermillion Ascent",
-     "description": "Charge forward, exploding on impact and instantly igniting enemies."
-    },
-    {
-     "name": "Vermillion Revival",
-     "description": "When dead, revive yourself in a fiery explosion."
-    },
-    {
-     "name": "Ignition",
-     "description": "Hit enemies with fire attacks to burn them."
-    }
-   ]
-  },
   "ashe": {
    "name": "Ashe",
    "role": "damage",
@@ -251,6 +208,84 @@
     }
    ]
   },
+  "anran": {
+   "name": "Anran",
+   "role": "damage",
+   "description": "The star graduate of Wuxing University’s Fire College, Anran is always burning to push her limits.",
+   "location": "Wuxing University, Chengdu (Previous), Watchpoint Gibraltar (Current)",
+   "age": 22,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Zhuque Fans",
+     "description": "Hand fans that shoot fiery projectiles."
+    },
+    {
+     "name": "Fan the Flames",
+     "description": "Hot wind blast that amplifies burning damage."
+    },
+    {
+     "name": "Dancing Blaze",
+     "description": "Dodge all damage while striking nearby enemies, healing yourself for each enemy hit."
+    },
+    {
+     "name": "Inferno Rush",
+     "description": "Propel yourself forward and damage enemies you impact."
+    },
+    {
+     "name": "Vermillion Ascent",
+     "description": "Charge forward, exploding on impact and instantly igniting enemies."
+    },
+    {
+     "name": "Vermillion Revival",
+     "description": "When dead, revive yourself in a fiery explosion."
+    },
+    {
+     "name": "Ignition",
+     "description": "Hit enemies with fire attacks to burn them."
+    }
+   ]
+  },
+  "doctrine": {
+   "name": "Doctrine",
+   "role": "support",
+   "description": "A cyberneticist turned supervillain, Doctrine uses his fleet of life-draining drones to decree destiny.",
+   "location": "Watchpoint: Grímsvötn",
+   "age": 77,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Eternal Scepter",
+     "description": "Mid-range weapon that heals allies and damages enemies.  Infused: Fires a larger piercing blast."
+    },
+    {
+     "name": "Infuse",
+     "description": "Add a powerful effect to your next ability."
+    },
+    {
+     "name": "Invigorating Drones",
+     "description": "Deploy drones to an ally, granting attack speed and healing.  Infused: Also deploy drones to yourself."
+    },
+    {
+     "name": "Shrouded Momentum",
+     "description": "Rush horizontally with damage reduction.  Infused: Gain free-flight."
+    },
+    {
+     "name": "Deliverance",
+     "description": "Launch a swarm of drones that reduces enemy maximum health and grants allies overhealth."
+    }
+   ]
+  },
   "dmon": {
    "name": "D.Mon",
    "role": "tank",
@@ -299,41 +334,6 @@
     {
      "name": "Call Mech",
      "description": "Reassemble mech."
-    }
-   ]
-  },
-  "doctrine": {
-   "name": "Doctrine",
-   "role": "support",
-   "description": "A cyberneticist turned supervillain, Doctrine uses his fleet of life-draining drones to decree destiny.",
-   "location": "Watchpoint: Grímsvötn",
-   "age": 77,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Eternal Scepter",
-     "description": "Mid-range weapon that heals allies and damages enemies.  Infused: Fires a larger piercing blast."
-    },
-    {
-     "name": "Infuse",
-     "description": "Add a powerful effect to your next ability."
-    },
-    {
-     "name": "Invigorating Drones",
-     "description": "Deploy drones to an ally, granting attack speed and healing.  Infused: Also deploy drones to yourself."
-    },
-    {
-     "name": "Shrouded Momentum",
-     "description": "Rush horizontally with damage reduction.  Infused: Gain free-flight."
-    },
-    {
-     "name": "Deliverance",
-     "description": "Launch a swarm of drones that reduces enemy maximum health and grants allies overhealth."
     }
    ]
   },
@@ -524,37 +524,6 @@
     }
    ]
   },
-  "freja": {
-   "name": "Freja",
-   "role": "damage",
-   "description": "A search and rescue operative turned bounty hunter, Freja can find anyone for the right price.",
-   "location": "Copenhagen, Denmark (formerly); Unknown",
-   "age": 34,
-   "hitpoints": {
-    "total": 225,
-    "health": 225,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Bola Shot",
-     "description": "Fire an explosive bola. Hitting an enemy wraps them up and pulls in other nearby enemies."
-    },
-    {
-     "name": "Quick Dash",
-     "description": "Vault in the direction you're moving and refresh Take Aim."
-    },
-    {
-     "name": "Take Aim",
-     "description": "Slow your momentum to take aim with a high speed explosive bolt. Using Quick Dash refreshes Take Aim."
-    },
-    {
-     "name": "Updraft",
-     "description": "Launch upward with a gust of wind."
-    }
-   ]
-  },
   "genji": {
    "name": "Genji",
    "role": "damage",
@@ -587,6 +556,37 @@
     {
      "name": "Cyber-Agility",
      "description": "Climb on walls and double jump."
+    }
+   ]
+  },
+  "freja": {
+   "name": "Freja",
+   "role": "damage",
+   "description": "A search and rescue operative turned bounty hunter, Freja can find anyone for the right price.",
+   "location": "Copenhagen, Denmark (formerly); Unknown",
+   "age": 34,
+   "hitpoints": {
+    "total": 225,
+    "health": 225,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Bola Shot",
+     "description": "Fire an explosive bola. Hitting an enemy wraps them up and pulls in other nearby enemies."
+    },
+    {
+     "name": "Quick Dash",
+     "description": "Vault in the direction you're moving and refresh Take Aim."
+    },
+    {
+     "name": "Take Aim",
+     "description": "Slow your momentum to take aim with a high speed explosive bolt. Using Quick Dash refreshes Take Aim."
+    },
+    {
+     "name": "Updraft",
+     "description": "Launch upward with a gust of wind."
     }
    ]
   },
@@ -808,6 +808,41 @@
     }
    ]
   },
+  "junkrat": {
+   "name": "Junkrat",
+   "role": "damage",
+   "description": "Junkrat is an explosives-obsessed demolitionist who lives to cause chaos and destruction.",
+   "location": "Junkertown, Australia (formerly)",
+   "age": 27,
+   "hitpoints": {
+    "total": 250,
+    "health": 250,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Frag Launcher",
+     "description": "Bouncing explosive projectile weapon."
+    },
+    {
+     "name": "Concussion Mine",
+     "description": "Throw a knockback mine with LSHIFT then detonate it with ABILITY 1."
+    },
+    {
+     "name": "Steel Trap",
+     "description": "Place an immobilizing trap."
+    },
+    {
+     "name": "RIP-Tire",
+     "description": "Drive and detonate an exploding tire."
+    },
+    {
+     "name": "Total Mayhem",
+     "description": "Deals no damage to self with explosives. Drop bombs on death."
+    }
+   ]
+  },
   "juno": {
    "name": "Juno",
    "role": "support",
@@ -844,41 +879,6 @@
     {
      "name": "Martian Overboots",
      "description": "While airborne, press SPACE to double jump and hold SPACE to hover."
-    }
-   ]
-  },
-  "junkrat": {
-   "name": "Junkrat",
-   "role": "damage",
-   "description": "Junkrat is an explosives-obsessed demolitionist who lives to cause chaos and destruction.",
-   "location": "Junkertown, Australia (formerly)",
-   "age": 27,
-   "hitpoints": {
-    "total": 250,
-    "health": 250,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Frag Launcher",
-     "description": "Bouncing explosive projectile weapon."
-    },
-    {
-     "name": "Concussion Mine",
-     "description": "Throw a knockback mine with LSHIFT then detonate it with ABILITY 1."
-    },
-    {
-     "name": "Steel Trap",
-     "description": "Place an immobilizing trap."
-    },
-    {
-     "name": "RIP-Tire",
-     "description": "Drive and detonate an exploding tire."
-    },
-    {
-     "name": "Total Mayhem",
-     "description": "Deals no damage to self with explosives. Drop bombs on death."
     }
    ]
   },
@@ -1096,6 +1096,37 @@
     }
    ]
   },
+  "moira": {
+   "name": "Moira",
+   "role": "support",
+   "description": "Equal parts brilliant and controversial, scientist Moira O'Deorain is on the cutting edge of genetic engineering, searching for a way to rewrite the fundamental building blocks of life.",
+   "location": "Oasis, Iraq",
+   "age": 50,
+   "hitpoints": {
+    "total": 225,
+    "health": 225,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Biotic Grasp",
+     "description": "Hold to heal all allies in front of you. Consumes biotic energy.  Long range beam weapon. Damage dealt heals you and replenishes your biotic energy."
+    },
+    {
+     "name": "Biotic Orb",
+     "description": "Launch a bouncing sphere that either heals nearby allies or damages nearby enemies."
+    },
+    {
+     "name": "Fade",
+     "description": "Disappear, move faster, and become invulnerable, but you cannot shoot."
+    },
+    {
+     "name": "Coalescence",
+     "description": "Fire a beam that heals allies and damages enemies."
+    }
+   ]
+  },
   "mizuki": {
    "name": "Mizuki",
    "role": "support",
@@ -1132,37 +1163,6 @@
     {
      "name": "Remedy Aura",
      "description": "Heal nearby allies. Grows stronger when damaging and healing others."
-    }
-   ]
-  },
-  "moira": {
-   "name": "Moira",
-   "role": "support",
-   "description": "Equal parts brilliant and controversial, scientist Moira O'Deorain is on the cutting edge of genetic engineering, searching for a way to rewrite the fundamental building blocks of life.",
-   "location": "Oasis, Iraq",
-   "age": 50,
-   "hitpoints": {
-    "total": 225,
-    "health": 225,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Biotic Grasp",
-     "description": "Hold to heal all allies in front of you. Consumes biotic energy.  Long range beam weapon. Damage dealt heals you and replenishes your biotic energy."
-    },
-    {
-     "name": "Biotic Orb",
-     "description": "Launch a bouncing sphere that either heals nearby allies or damages nearby enemies."
-    },
-    {
-     "name": "Fade",
-     "description": "Disappear, move faster, and become invulnerable, but you cannot shoot."
-    },
-    {
-     "name": "Coalescence",
-     "description": "Fire a beam that heals allies and damages enemies."
     }
    ]
   },
@@ -1485,6 +1485,37 @@
     }
    ]
   },
+  "sojourn": {
+   "name": "Sojourn",
+   "role": "damage",
+   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
+   "location": "Toronto, Canada",
+   "age": 51,
+   "hitpoints": {
+    "total": 225,
+    "health": 225,
+    "armor": 0,
+    "shields": 0
+   },
+   "abilities": [
+    {
+     "name": "Railgun",
+     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
+    },
+    {
+     "name": "Power Slide",
+     "description": "Ground slide that can cancel into a high jump."
+    },
+    {
+     "name": "Disruptor Shot",
+     "description": "Launch an energy burst that deals damage to enemies within it."
+    },
+    {
+     "name": "Overclock",
+     "description": "Railgun energy auto-charges for a short duration."
+    }
+   ]
+  },
   "soldier-76": {
    "name": "Soldier: 76",
    "role": "damage",
@@ -1520,68 +1551,6 @@
     }
    ]
   },
-  "sojourn": {
-   "name": "Sojourn",
-   "role": "damage",
-   "description": "As a leader in the bygone days of Overwatch, Vivian Chase, callsign Sojourn, is determined to ensure its new heroes don’t repeat the mistakes of the past.",
-   "location": "Toronto, Canada",
-   "age": 51,
-   "hitpoints": {
-    "total": 225,
-    "health": 225,
-    "armor": 0,
-    "shields": 0
-   },
-   "abilities": [
-    {
-     "name": "Railgun",
-     "description": "Rapid firing projectiles that generate energy on hit.  High impact shot that consumes stored energy and pierces enemies."
-    },
-    {
-     "name": "Power Slide",
-     "description": "Ground slide that can cancel into a high jump."
-    },
-    {
-     "name": "Disruptor Shot",
-     "description": "Launch an energy burst that deals damage to enemies within it."
-    },
-    {
-     "name": "Overclock",
-     "description": "Railgun energy auto-charges for a short duration."
-    }
-   ]
-  },
-  "symmetra": {
-   "name": "Symmetra",
-   "role": "damage",
-   "description": "Symmetra literally bends reality. By manipulating hard-light constructs, she crafts the world as she wishes it to be, in hopes of engineering a perfect society.",
-   "location": "Utopaea, India",
-   "age": 30,
-   "hitpoints": {
-    "total": 275,
-    "health": 125,
-    "armor": 0,
-    "shields": 150
-   },
-   "abilities": [
-    {
-     "name": "Photon Projector",
-     "description": "Short-range beam weapon with increasing damage.  Hold to charge, release to fire explosive orb."
-    },
-    {
-     "name": "Sentry Turret",
-     "description": "Deploy a small turret that damages and slows enemies."
-    },
-    {
-     "name": "Teleporter",
-     "description": "Create two temporary teleporters that enable instant travel between them."
-    },
-    {
-     "name": "Photon Barrier",
-     "description": "Deploy a massive energy barrier."
-    }
-   ]
-  },
   "sombra": {
    "name": "Sombra",
    "role": "support",
@@ -1614,6 +1583,37 @@
     {
      "name": "EMP",
      "description": "Deal damage to all nearby enemies equal to a percentage of their current health, hacking them and destroying barriers around you."
+    }
+   ]
+  },
+  "symmetra": {
+   "name": "Symmetra",
+   "role": "damage",
+   "description": "Symmetra literally bends reality. By manipulating hard-light constructs, she crafts the world as she wishes it to be, in hopes of engineering a perfect society.",
+   "location": "Utopaea, India",
+   "age": 30,
+   "hitpoints": {
+    "total": 275,
+    "health": 125,
+    "armor": 0,
+    "shields": 150
+   },
+   "abilities": [
+    {
+     "name": "Photon Projector",
+     "description": "Short-range beam weapon with increasing damage.  Hold to charge, release to fire explosive orb."
+    },
+    {
+     "name": "Sentry Turret",
+     "description": "Deploy a small turret that damages and slows enemies."
+    },
+    {
+     "name": "Teleporter",
+     "description": "Create two temporary teleporters that enable instant travel between them."
+    },
+    {
+     "name": "Photon Barrier",
+     "description": "Deploy a massive energy barrier."
     }
    ]
   },
