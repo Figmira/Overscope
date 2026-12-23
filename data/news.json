@@ -1,6 +1,15 @@
 {
- "checkedAt": "2026-12-23T13:43:52.559Z",
+ "checkedAt": "2026-12-23T20:39:20.596Z",
  "patches": [
+  {
+   "kind": "patch",
+   "title": "Overwatch Retail Patch Notes – December 8, 2026 – Addendum",
+   "date": "2026-12-23",
+   "summary": "Covers: Addendum · 5v5 Hero Updates · Tank · Orisa · 6v6 Hero Updates · Tank",
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/#patch-2026-12-23",
+   "image": "",
+   "source": "Blizzard · Patch notes"
+  },
   {
    "kind": "patch",
    "title": "Overwatch Retail Patch Notes – December 18, 2026",
@@ -214,23 +223,23 @@
  "sources": [
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
-   "items": 5,
-   "fetchedAt": 1798033432837
+   "items": 6,
+   "fetchedAt": 1798058361095
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1798033432875
+   "fetchedAt": 1798058362448
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
    "items": 3,
-   "fetchedAt": 1798033433129
+   "fetchedAt": 1798058366110
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1798033433527
+   "fetchedAt": 1798058366521
   }
  ],
  "errors": [],
