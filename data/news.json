@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31T21:23:10.429Z",
+ "checkedAt": "2027-01-01T06:49:02.386Z",
  "patches": [
   {
    "kind": "patch",
@@ -79,33 +79,6 @@
    "date": "2026-11-03",
    "summary": "Covers: Taking Reign · OWCS World Finals Cheer Rally · Drive Signature Customization · Junkrat's Loot Hunt + Double XP Weekend · Excavation Initiative · General Updates",
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/#patch-2026-11-03",
-   "image": "",
-   "source": "Blizzard · Patch notes"
-  },
-  {
-   "kind": "patch",
-   "title": "Overwatch Retail Patch Notes – October 20, 2026",
-   "date": "2026-10-20",
-   "summary": "Covers: Bug Fix Update · Bug Fixes",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-20",
-   "image": "",
-   "source": "Blizzard · Patch notes"
-  },
-  {
-   "kind": "patch",
-   "title": "Overwatch Retail Patch Notes – October 13, 2026",
-   "date": "2026-10-13",
-   "summary": "Covers: Hotfix Update · Hero Updates · Doctrine · Sombra · Roadhog · Kiriko",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-13",
-   "image": "",
-   "source": "Blizzard · Patch notes"
-  },
-  {
-   "kind": "patch",
-   "title": "Overwatch Retail Patch Notes – October 6, 2026",
-   "date": "2026-10-06",
-   "summary": "Covers: Reign of Talon - Season 5: A Grim Doctrine · General Updates · Competitive Play Updates · Hero Updates · Hero Reworks · Roadhog",
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/#patch-2026-10-06",
    "image": "",
    "source": "Blizzard · Patch notes"
   }
@@ -224,22 +197,22 @@
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/",
    "items": 6,
-   "fetchedAt": 1798752191102
+   "fetchedAt": 1798786143134
+  },
+  {
+   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/12/",
+   "items": 6,
+   "fetchedAt": 1798786143220
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/11/",
    "items": 3,
-   "fetchedAt": 1798752195282
-  },
-  {
-   "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/live/2026/10/",
-   "items": 3,
-   "fetchedAt": 1798752199531
+   "fetchedAt": 1798786143622
   },
   {
    "url": "https://overwatch.blizzard.com/en-us/news/",
    "items": 12,
-   "fetchedAt": 1798752199907
+   "fetchedAt": 1798786144076
   }
  ],
  "errors": [],
